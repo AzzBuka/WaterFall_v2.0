@@ -1,0 +1,2 @@
+Скопируйте сюда ваши файлы из проекта: config.h, console.*, device.*, logic.*,
+main.cpp, net.*, settings.*, web.*, display.*. Этот файл затем удалите.
